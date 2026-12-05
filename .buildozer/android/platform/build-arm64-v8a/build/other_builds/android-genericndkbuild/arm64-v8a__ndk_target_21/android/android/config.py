@@ -1,0 +1,10 @@
+BOOTSTRAP = 'webview'
+IS_SDL2 = 0
+IS_SDL3 = 0
+PY2 = 0
+ANDROID_LIBS_DIR = '/root/workspace/xuexi_tong_answer/.buildozer/android/platform/build-arm64-v8a/build/libs_collections/xuexi_tong_answer/arm64-v8a:/root/workspace/xuexi_tong_answer/.buildozer/android/platform/build-arm64-v8a/build/bootstrap_builds/webview/obj/local/arm64-v8a'
+JAVA_NAMESPACE = 'org.kivy.android'
+JNI_NAMESPACE = 'org/kivy/android'
+ACTIVITY_CLASS_NAME = 'org.kivy.android.PythonActivity'
+ACTIVITY_CLASS_NAMESPACE = 'org/kivy/android/PythonActivity'
+SERVICE_CLASS_NAME = 'org.kivy.android.PythonService'

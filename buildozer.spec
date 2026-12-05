@@ -1,0 +1,19 @@
+[app]
+title = 学习通答题助手
+package.name = xuexi_tong_answer
+package.domain = org.local
+source.dir = .
+source.include_exts = py,json
+version = 0.1
+requirements = python3,requests,pillow,pytesseract
+orientation = portrait
+fullscreen = 0
+android.archs = arm64-v8a
+android.permissions = INTERNET,READ_EXTERNAL_STORAGE,WRITE_EXTERNAL_STORAGE
+android.api = 33
+android.minapi = 21
+android.ndk = 25b
+android.accept_sdk_license = True
+p4a.branch = master
+android.build_tools_version = 34.0.0
+p4a.bootstrap = webview
