@@ -1,33 +1,3 @@
-# 学习通自动答题助手 - Android APK 构建项目
-
-## 使用 GitHub Actions 自动构建 APK
-
-### 1. 创建 GitHub 仓库
-- 在 GitHub 新建仓库 `xuexi-tong-answer`
-- 设为 Public（私有仓库 Actions 分钟数有限制）
-
-### 2. 推送代码
-```bash
-cd /root/workspace/xuexi_tong_answer
-git remote add origin https://github.com/你的用户名/xuexi-tong-answer.git
-git branch -M main
-git push -u origin main
-```
-
-### 3. 触发构建
-- 推送后自动触发，或在 Actions 页面点 "Run workflow"
-- 等待 5-15 分钟
-
-### 4. 下载 APK
-- Actions 完成后，点击构建任务 → Artifacts → `xuexi-tong-answer-apk`
-- 下载 `app-debug.apk` 或 `xuexi_tong_answer-0.1-armeabi-v7a-debug.apk`
-
-### 5. 安装到手机
-- 传到手机，开启"允许安装未知来源应用"
-- 点击安装
-
----
-
 ## 本地文件结构
 ```
 xuexi_tong_answer/
